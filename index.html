@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0a101b">
+  <meta name="description" content="用 30 天合成电价体验分时行情、研究报告、材料核对与储能回测。">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>电力市场研究 Agent · 交互演示</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="sim.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><div class="wrap top">
+    <button class="brand" data-page="market"><img src="favicon.svg" width="33" height="33" alt="">电力市场研究 <span>Agent</span></button>
+    <nav aria-label="功能导航"></nav>
+    <div class="utilities"><button class="tag" data-action="about">合成数据 <span>?</span></button></div>
+  </div></header>
+  <main class="wrap" id="main"><noscript>请启用 JavaScript 以计算模拟行情和回测结果。</noscript></main>
+  <footer class="wrap"><span>交互演示 · 全部使用合成数据，仅供研究方法演示</span><button data-action="about">使用说明</button></footer>
+  <dialog aria-labelledby="dialog-title"><div class="cap"><h2 id="dialog-title"></h2><button class="icon" data-action="close" aria-label="关闭">×</button></div><div id="dialog-body"></div></dialog>
+</body>
+</html>
